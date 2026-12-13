@@ -80,6 +80,19 @@ footer{padding:25px;text-align:center;border-top:1px solid #514329;color:#888;fo
 </div>
 <p class="intro">More collections coming soon.</p>
 </section>
+
+<section id="about">
+  <h2 id="about-title">About Us</h2>
+
+  <p class="intro" id="about-text">
+    SAMURAI ART STUDIO celebrates the spirit of Japan
+    through digital art inspired by samurai culture,
+    traditional Japanese aesthetics and timeless beauty.
+    We bring the essence of Japanese heritage
+    into modern everyday life.
+  </p>
+</section>
+
 </main>
 
 <footer>© 2026 SAMURAI ART STUDIO</footer>
@@ -135,6 +148,15 @@ function changeHomeLanguage(lang) {
 
 document.querySelector('#collection > .intro:last-child').textContent =
   ja ? '新しいコレクションも近日公開予定です。' : 'More collections coming soon.';
+
+
+document.querySelector('#about-title').textContent =
+  ja ? '私たちについて' : 'About Us';
+
+document.querySelector('#about-text').textContent =
+  ja
+    ? 'SAMURAI ART STUDIOは、侍文化、日本の伝統美、時代を超えた美しさに着想を得たデジタルアートを通じて、日本の精神を世界に届けるブランドです。日本の伝統を現代の日常に取り入れる作品をお届けします。'
+    : 'SAMURAI ART STUDIO celebrates the spirit of Japan through digital art inspired by samurai culture, traditional Japanese aesthetics and timeless beauty. We bring the essence of Japanese heritage into modern everyday life.';
 
   document.documentElement.lang = lang;
 }
