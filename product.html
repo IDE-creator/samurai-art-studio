@@ -101,6 +101,27 @@ footer {
 <footer>
   © 2026 SAMURAI ART STUDIO
 </footer>
+<script>
+function changeLanguage(lang) {
+  const ja = lang === 'ja';
 
+  document.querySelector('main h1').textContent =
+    ja ? '侍の美 ― スマホ壁紙10枚セット' :
+    'The Beauty of Samurai – 10 Wallpapers';
+
+  document.querySelector('.description').textContent =
+    ja
+      ? '日本の伝統的な侍の美しさと精神を表現したデジタル作品です。スマートフォン用壁紙10枚を収録しています。'
+      : 'Discover the beauty and spirit of traditional Japanese samurai art. This digital collection includes 10 Japanese-inspired smartphone wallpapers. Bring the elegance of Japan to your everyday life.';
+
+  document.querySelector('.price').textContent =
+    ja ? '近日公開' : 'Coming Soon';
+
+  document.querySelector('.back').textContent =
+    ja ? '← 商品一覧に戻る' : '← Back to Collection';
+
+  document.documentElement.lang = lang;
+}
+</script>
 </body>
 </html>
