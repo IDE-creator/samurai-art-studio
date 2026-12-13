@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>License | SAMURAI ART STUDIO</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #101010;
+  color: #f5f0e6;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 24px 16px;
+  text-align: center;
+  border-bottom: 1px solid #8b713d;
+}
+
+header h2 {
+  color: #c5a45b;
+  letter-spacing: 3px;
+  font-size: 19px;
+}
+
+header p {
+  color: #aaa;
+  letter-spacing: 3px;
+  font-size: 11px;
+}
+
+button {
+  margin: 5px;
+  padding: 8px 14px;
+  background: #222;
+  color: #d5b66d;
+  border: 1px solid #8b713d;
+  border-radius: 4px;
+}
+
+main {
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 20px;
+  line-height: 1.9;
+}
+
+h1, h2 {
+  color: #d5b66d;
+}
+
+section {
+  margin-top: 30px;
+}
+
+li, p {
+  color: #ccc;
+}
+
+.back {
+  display: inline-block;
+  margin-top: 30px;
+  color: #d5b66d;
+  text-decoration: none;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #777;
+  border-top: 1px solid #333;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>SAMURAI ART STUDIO</h2>
+  <p>THE SPIRIT OF JAPAN</p>
+
+  <button onclick="changeLanguage('en')">English</button>
+  <button onclick="changeLanguage('ja')">日本語</button>
+</header>
+
+<main>
+
+<h1 id="title">Digital Product License</h1>
+
+<p id="intro">
+By purchasing or downloading our digital products, you agree to the following terms.
+</p>
+
+<section>
+<h2 id="personal-title">1. Permitted Use</h2>
+<ul id="personal-list">
+<li>Use the wallpapers for personal purposes.</li>
+<li>Set the images as smartphone wallpapers.</li>
+<li>Store copies on your personal devices.</li>
+</ul>
+</section>
+
+<section>
+<h2 id="prohibited-title">2. Prohibited Use</h2>
+<ul id="prohibited-list">
+<li>Reselling or redistributing the original files.</li>
+<li>Sharing the files publicly or uploading them to other websites.</li>
+<li>Claiming the artwork as your own.</li>
+<li>Using the artwork commercially without written permission.</li>
+</ul>
+</section>
+
+<section>
+<h2 id="copyright-title">3. Copyright</h2>
+<p id="copyright-text">
+All artwork remains the intellectual property of its creator.
+Purchasing a digital product does not transfer copyright ownership.
+</p>
+</section>
+
+<section>
+<h2 id="refund-title">4. Digital Products</h2>
+<p id="refund-text">
+This is a digital product. No physical item will be shipped.
+Please check the product details before purchasing.
+</p>
+</section>
+
+<section>
+<h2 id="contact-title">5. Contact</h2>
+<p id="contact-text">
+For questions about these terms, please contact SAMURAI ART STUDIO.
+</p>
+</section>
+
+<a class="back" id="back" href="index.html">
+← Back to Home
+</a>
+
+</main>
+
+<footer>
+© 2026 SAMURAI ART STUDIO
+</footer>
+
+<script>
+function changeLanguage(lang) {
+  const ja = lang === 'ja';
+
+  const translations = {
+    title: ja ? 'デジタル商品の利用条件' : 'Digital Product License',
+    intro: ja
+      ? '当スタジオのデジタル商品を購入またはダウンロードすることで、以下の条件に同意したものとします。'
+      : 'By purchasing or downloading our digital products, you agree to the following terms.',
+    'personal-title': ja ? '1. 許可される利用' : '1. Permitted Use',
+    'personal-list': ja
+      ? '<li>壁紙を個人利用すること。</li><li>スマートフォンの壁紙として設定すること。</li><li>個人所有の端末に保存すること。</li>'
+      : '<li>Use the wallpapers for personal purposes.</li><li>Set the images as smartphone wallpapers.</li><li>Store copies on your personal devices.</li>',
+    'prohibited-title': ja ? '2. 禁止事項' : '2. Prohibited Use',
+    'prohibited-list': ja
+      ? '<li>元のファイルを再販売・再配布すること。</li><li>ファイルを公開したり、他のウェブサイトにアップロードすること。</li><li>作品を自分の制作物と偽ること。</li><li>書面による許可なく商用利用すること。</li>'
+      : '<li>Reselling or redistributing the original files.</li><li>Sharing the files publicly or uploading them to other websites.</li><li>Claiming the artwork as your own.</li><li>Using the artwork commercially without written permission.</li>',
+    'copyright-title': ja ? '3. 著作権' : '3. Copyright',
+    'copyright-text': ja
+      ? 'すべての作品の知的財産権は制作者に帰属します。デジタル商品の購入によって著作権が譲渡されることはありません。'
+      : 'All artwork remains the intellectual property of its creator. Purchasing a digital product does not transfer copyright ownership.',
+    'refund-title': ja ? '4. デジタル商品について' : '4. Digital Products',
+    'refund-text': ja
+      ? '本商品はデジタル商品です。物理的な商品の発送はありません。購入前に商品内容をご確認ください。'
+      : 'This is a digital product. No physical item will be shipped. Please check the product details before purchasing.',
+    'contact-title': ja ? '5. お問い合わせ' : '5. Contact',
+    'contact-text': ja
+      ? '利用条件についてご質問がある場合は、SAMURAI ART STUDIOまでお問い合わせください。'
+      : 'For questions about these terms, please contact SAMURAI ART STUDIO.',
+    back: ja ? '← ホームに戻る' : '← Back to Home'
+  };
+
+  Object.keys(translations).forEach(id => {
+    const element = document.getElementById(id);
+    if (element) element.innerHTML = translations[id];
+  });
+
+  document.documentElement.lang = lang;
+}
+</script>
+
+</body>
+</html>
