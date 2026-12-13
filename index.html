@@ -84,23 +84,56 @@ footer{padding:25px;text-align:center;border-top:1px solid #514329;color:#888;fo
 
 <footer>© 2026 SAMURAI ART STUDIO</footer>
 
+
 <script>
 function changeHomeLanguage(lang) {
   const ja = lang === 'ja';
 
-  document.querySelector('.hero h2').textContent =
-    ja ? '侍の芸術を発見する' : 'Discover the Art of Samurai';
+  document.querySelector('.hero h1').innerHTML =
+    ja ? '侍の芸術を<br>発見する' : 'Discover the Art<br>of Samurai';
 
   document.querySelector('.hero p').textContent =
-    ja ? '日本の伝統と美を、あなたの日常に。' :
-    'Experience the beauty and spirit of Japan.';
+    ja
+      ? '侍の精神、日本の美しさと伝統を感じるデジタルアート。'
+      : 'Explore Japanese-inspired digital wallpapers and artwork, inspired by the spirit, beauty and tradition of Japan.';
 
-  document.querySelector('.products h2').textContent =
-    ja ? '商品コレクション' : 'Our Collection';
+  document.querySelector('#collection h2').textContent =
+    ja ? 'デジタルアートコレクション' : 'Digital Art Collection';
+
+  document.querySelector('#collection .intro').textContent =
+    ja
+      ? '侍文化、伝統的な日本の水墨画、時代を超えた風景から着想を得たデジタル作品。'
+      : 'A collection of digital artworks inspired by samurai culture, traditional Japanese ink painting and timeless landscapes.';
+
+  document.querySelector('.hero .button').textContent =
+    ja ? 'コレクションを見る' : 'EXPLORE COLLECTION';
+
+  document.querySelectorAll('.product h3')[0].textContent =
+    ja ? '侍の美 ― スマホ壁紙10枚セット' : 'The Beauty of Samurai – 10 Wallpapers';
+
+  document.querySelectorAll('.product p')[0].textContent =
+    ja ? '日本の侍をテーマにしたスマートフォン壁紙10枚セット。' :
+    'A collection of 10 Japanese-inspired samurai wallpapers. Bring the spirit of Japan to your smartphone.';
+
+  document.querySelector('.price').textContent =
+    ja ? '近日公開' : 'Coming Soon';
+
+  document.querySelectorAll('.product h3')[1].textContent =
+    ja ? '日本の伝統' : 'Japan Heritage';
+
+  document.querySelectorAll('.product p')[1].textContent =
+    ja ? '日本の伝統をテーマにしたアート' : 'Japanese inspired art';
+
+  document.querySelectorAll('.product h3')[2].textContent =
+    ja ? '日本の風景' : 'Japanese Landscapes';
+
+  document.querySelectorAll('.product p')[2].textContent =
+    ja ? 'デジタル壁紙コレクション' : 'Digital wallpaper collection';
 
   document.documentElement.lang = lang;
 }
 </script>
+
 
 </body>
 </html>
