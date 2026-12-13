@@ -114,6 +114,19 @@ footer{padding:25px;text-align:center;border-top:1px solid #514329;color:#888;fo
   </div>
 </section>
 
+<section id="contact">
+  <h2 id="contact-title">Contact Us</h2>
+
+  <p class="intro" id="contact-text">
+    Have a question about our digital artwork?
+    We look forward to hearing from you.
+  </p>
+
+  <p id="contact-note">
+    Contact information coming soon.
+  </p>
+</section>
+
 </main>
 
 <footer>© 2026 SAMURAI ART STUDIO</footer>
@@ -202,6 +215,18 @@ document.querySelector('#feature3-title').textContent =
 document.querySelector('#feature3-text').textContent =
   ja ? '日常を彩るデジタルアート。' :
   'Digital artwork for your everyday life.';
+
+document.querySelector('#contact-title').textContent =
+  ja ? 'お問い合わせ' : 'Contact Us';
+
+document.querySelector('#contact-text').textContent =
+  ja
+    ? 'デジタルアートについてご質問がありますか？お気軽にお問い合わせください。'
+    : 'Have a question about our digital artwork? We look forward to hearing from you.';
+
+document.querySelector('#contact-note').textContent =
+  ja ? 'お問い合わせ先は近日公開予定です。' :
+  'Contact information coming soon.';
 
   document.documentElement.lang = lang;
 }
