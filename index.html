@@ -83,5 +83,24 @@ footer{padding:25px;text-align:center;border-top:1px solid #514329;color:#888;fo
 </main>
 
 <footer>© 2026 SAMURAI ART STUDIO</footer>
+
+<script>
+function changeHomeLanguage(lang) {
+  const ja = lang === 'ja';
+
+  document.querySelector('.hero h2').textContent =
+    ja ? '侍の芸術を発見する' : 'Discover the Art of Samurai';
+
+  document.querySelector('.hero p').textContent =
+    ja ? '日本の伝統と美を、あなたの日常に。' :
+    'Experience the beauty and spirit of Japan.';
+
+  document.querySelector('.products h2').textContent =
+    ja ? '商品コレクション' : 'Our Collection';
+
+  document.documentElement.lang = lang;
+}
+</script>
+
 </body>
 </html>
