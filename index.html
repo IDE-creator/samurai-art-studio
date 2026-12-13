@@ -93,6 +93,27 @@ footer{padding:25px;text-align:center;border-top:1px solid #514329;color:#888;fo
   </p>
 </section>
 
+<section id="features">
+  <h2 id="features-title">Why Choose Us</h2>
+
+  <div class="products">
+    <div class="product">
+      <h3 id="feature1-title">High Quality</h3>
+      <p id="feature1-text">Carefully designed digital artwork.</p>
+    </div>
+
+    <div class="product">
+      <h3 id="feature2-title">Japanese Inspiration</h3>
+      <p id="feature2-text">Inspired by traditional Japanese culture.</p>
+    </div>
+
+    <div class="product">
+      <h3 id="feature3-title">Digital Products</h3>
+      <p id="feature3-text">Digital artwork for your everyday life.</p>
+    </div>
+  </div>
+</section>
+
 </main>
 
 <footer>© 2026 SAMURAI ART STUDIO</footer>
@@ -157,6 +178,30 @@ document.querySelector('#about-text').textContent =
   ja
     ? 'SAMURAI ART STUDIOは、侍文化、日本の伝統美、時代を超えた美しさに着想を得たデジタルアートを通じて、日本の精神を世界に届けるブランドです。日本の伝統を現代の日常に取り入れる作品をお届けします。'
     : 'SAMURAI ART STUDIO celebrates the spirit of Japan through digital art inspired by samurai culture, traditional Japanese aesthetics and timeless beauty. We bring the essence of Japanese heritage into modern everyday life.';
+
+document.querySelector('#features-title').textContent =
+  ja ? '選ばれる理由' : 'Why Choose Us';
+
+document.querySelector('#feature1-title').textContent =
+  ja ? '高品質' : 'High Quality';
+
+document.querySelector('#feature1-text').textContent =
+  ja ? '丁寧にデザインされたデジタルアート。' :
+  'Carefully designed digital artwork.';
+
+document.querySelector('#feature2-title').textContent =
+  ja ? '日本からのインスピレーション' : 'Japanese Inspiration';
+
+document.querySelector('#feature2-text').textContent =
+  ja ? '日本の伝統文化から着想を得た作品。' :
+  'Inspired by traditional Japanese culture.';
+
+document.querySelector('#feature3-title').textContent =
+  ja ? 'デジタル商品' : 'Digital Products';
+
+document.querySelector('#feature3-text').textContent =
+  ja ? '日常を彩るデジタルアート。' :
+  'Digital artwork for your everyday life.';
 
   document.documentElement.lang = lang;
 }
