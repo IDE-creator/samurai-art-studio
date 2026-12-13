@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy | SAMURAI ART STUDIO</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #101010;
+  color: #f5f0e6;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 24px 16px;
+  text-align: center;
+  border-bottom: 1px solid #8b713d;
+}
+
+header h2 {
+  color: #c5a45b;
+  letter-spacing: 3px;
+  font-size: 19px;
+}
+
+header p {
+  color: #aaa;
+  letter-spacing: 3px;
+  font-size: 11px;
+}
+
+button {
+  margin: 5px;
+  padding: 8px 14px;
+  background: #222;
+  color: #d5b66d;
+  border: 1px solid #8b713d;
+  border-radius: 4px;
+}
+
+main {
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 20px;
+  line-height: 1.9;
+}
+
+h1, h2 { color: #d5b66d; }
+
+section { margin-top: 30px; }
+
+p, li { color: #ccc; }
+
+.back {
+  display: inline-block;
+  margin-top: 30px;
+  color: #d5b66d;
+  text-decoration: none;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #777;
+  border-top: 1px solid #333;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>SAMURAI ART STUDIO</h2>
+  <p>THE SPIRIT OF JAPAN</p>
+  <button onclick="changeLanguage('en')">English</button>
+  <button onclick="changeLanguage('ja')">日本語</button>
+</header>
+
+<main>
+
+<h1 id="title">Privacy Policy</h1>
+
+<p id="intro">
+SAMURAI ART STUDIO respects your privacy. This policy explains how information may be handled when you visit our website.
+</p>
+
+<section>
+<h2 id="info-title">1. Information We Collect</h2>
+<p id="info-text">
+We do not directly request or store personal information through this website.
+However, our hosting provider may process basic technical information, such as browser and access data, to operate and protect the website.
+</p>
+</section>
+
+<section>
+<h2 id="cookies-title">2. Cookies</h2>
+<p id="cookies-text">
+This website does not intentionally use cookies for advertising or tracking.
+Third-party services may have their own data practices.
+</p>
+</section>
+
+<section>
+<h2 id="third-title">3. Third-Party Services</h2>
+<p id="third-text">
+This website is hosted using GitHub Pages. GitHub may process technical information in accordance with its own privacy policy.
+</p>
+</section>
+
+<section>
+<h2 id="security-title">4. Data Security</h2>
+<p id="security-text">
+We take reasonable steps to keep our website secure. However, no internet transmission or storage method can be guaranteed to be completely secure.
+</p>
+</section>
+
+<section>
+<h2 id="changes-title">5. Changes to This Policy</h2>
+<p id="changes-text">
+This policy may be updated when necessary. Any changes will be posted on this page.
+</p>
+</section>
+
+<section>
+<h2 id="contact-title">6. Contact</h2>
+<p id="contact-text">
+For questions about this Privacy Policy, please contact SAMURAI ART STUDIO.
+</p>
+</section>
+
+<a class="back" id="back" href="index.html">← Back to Home</a>
+
+</main>
+
+<footer>
+  © 2026 SAMURAI ART STUDIO
+</footer>
+
+<script>
+function changeLanguage(lang) {
+  const ja = lang === 'ja';
+
+  const translations = {
+    title: ja ? 'プライバシーポリシー' : 'Privacy Policy',
+
+    intro: ja
+      ? 'SAMURAI ART STUDIOは、お客様のプライバシーを尊重します。このページでは、ウェブサイトの利用に関連する情報の取り扱いについて説明します。'
+      : 'SAMURAI ART STUDIO respects your privacy. This policy explains how information may be handled when you visit our website.',
+
+    'info-title': ja ? '1. 収集する情報' : '1. Information We Collect',
+    'info-text': ja
+      ? '当サイトでは、利用者に個人情報の入力を直接求めたり、個人情報を直接保存したりしていません。ただし、サイトの運営や保護のため、ホスティング事業者がブラウザ情報やアクセス情報などの技術情報を処理する場合があります。'
+      : 'We do not directly request or store personal information through this website. However, our hosting provider may process basic technical information, such as browser and access data, to operate and protect the website.',
+
+    'cookies-title': ja ? '2. Cookieについて' : '2. Cookies',
+    'cookies-text': ja
+      ? '当サイトでは、広告や追跡を目的としたCookieを意図的に使用していません。第三者サービスには、それぞれ独自の情報取り扱い方針がある場合があります。'
+      : 'This website does not intentionally use cookies for advertising or tracking. Third-party services may have their own data practices.',
+
+    'third-title': ja ? '3. 第三者サービス' : '3. Third-Party Services',
+    'third-text': ja
+      ? '当サイトはGitHub Pagesを利用して公開されています。GitHubは、独自のプライバシーポリシーに従って技術情報を処理する場合があります。'
+      : 'This website is hosted using GitHub Pages. GitHub may process technical information in accordance with its own privacy policy.',
+
+    'security-title': ja ? '4. 情報の安全管理' : '4. Data Security',
+    'security-text': ja
+      ? '当サイトは、ウェブサイトの安全性を保つため合理的な対策を行います。ただし、インターネット上の通信や保存について、完全な安全性を保証することはできません。'
+      : 'We take reasonable steps to keep our website secure. However, no internet transmission or storage method can be guaranteed to be completely secure.',
+
+    'changes-title': ja ? '5. ポリシーの変更' : '5. Changes to This Policy',
+    'changes-text': ja
+      ? '必要に応じて本ポリシーを変更する場合があります。変更内容はこのページに掲載します。'
+      : 'This policy may be updated when necessary. Any changes will be posted on this page.',
+
+    'contact-title': ja ? '6. お問い合わせ' : '6. Contact',
+    'contact-text': ja
+      ? 'プライバシーポリシーについてご質問がある場合は、SAMURAI ART STUDIOまでお問い合わせください。'
+      : 'For questions about this Privacy Policy, please contact SAMURAI ART STUDIO.',
+
+    back: ja ? '← ホームに戻る' : '← Back to Home'
+  };
+
+  Object.keys(translations).forEach(id => {
+    const element = document.getElementById(id);
+    if (element) element.textContent = translations[id];
+  });
+
+  document.documentElement.lang = lang;
+}
+</script>
+
+</body>
+</html>
