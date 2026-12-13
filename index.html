@@ -129,6 +129,12 @@ function changeHomeLanguage(lang) {
 
   document.querySelectorAll('.product p')[2].textContent =
     ja ? 'デジタル壁紙コレクション' : 'Digital wallpaper collection';
+    
+  document.querySelectorAll('.product p')[2].textContent =
+  ja ? 'デジタル壁紙コレクション' : 'Digital wallpaper collection';
+
+document.querySelector('#collection > .intro:last-child').textContent =
+  ja ? '新しいコレクションも近日公開予定です。' : 'More collections coming soon.';
 
   document.documentElement.lang = lang;
 }
