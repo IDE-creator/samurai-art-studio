@@ -6,58 +6,102 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Beauty of Samurai | SAMURAI ART STUDIO</title>
 <style>
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
+
 body {
   margin: 0;
   background: #101010;
   color: #f5f0e6;
   font-family: Arial, sans-serif;
 }
+
 header {
   padding: 24px 16px;
   text-align: center;
   border-bottom: 1px solid #8b713d;
 }
+
 header h2 {
   color: #c5a45b;
   letter-spacing: 3px;
   font-size: 19px;
 }
+
 header p {
   color: #aaa;
   letter-spacing: 3px;
   font-size: 11px;
 }
+
+header button {
+  margin: 5px;
+  padding: 8px 14px;
+  background: #222;
+  color: #d5b66d;
+  border: 1px solid #8b713d;
+  border-radius: 4px;
+}
+
 main {
   max-width: 850px;
   margin: 40px auto;
   padding: 20px;
 }
+
 .product-image {
   width: 100%;
   border-radius: 5px;
+  cursor: zoom-in;
 }
+
 h1 {
   color: #d5b66d;
   font-size: 27px;
 }
+
 .description {
   color: #ccc;
   line-height: 1.8;
 }
+
+.details {
+  margin-top: 30px;
+  padding: 20px;
+  background: #191919;
+  border: 1px solid #5c4b2c;
+  border-radius: 5px;
+  line-height: 1.9;
+}
+
+.details h2 {
+  color: #d5b66d;
+  font-size: 19px;
+}
+
+.details p,
+.details li {
+  color: #ccc;
+}
+
 .price {
   color: #d5b66d;
   font-size: 20px;
   margin-top: 25px;
 }
+
+.notice {
+  color: #999;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
 .back {
   display: inline-block;
   margin-top: 25px;
   color: #d5b66d;
   text-decoration: none;
 }
+
 footer {
   text-align: center;
   padding: 30px;
@@ -66,62 +110,103 @@ footer {
 }
 </style>
 </head>
+
 <body>
 
 <header>
   <h2>SAMURAI ART STUDIO</h2>
   <p>THE SPIRIT OF JAPAN</p>
-
   <button onclick="changeLanguage('en')">English</button>
   <button onclick="changeLanguage('ja')">日本語</button>
 </header>
 
 <main>
+
 <img
-    class="product-image"
-    src="samurai-collection.png"
-    alt="The Beauty of Samurai wallpaper collection"
-    onclick="window.open(this.src, '_blank')"
-    style="cursor: zoom-in;"
+  class="product-image"
+  src="samurai-collection.png"
+  alt="The Beauty of Samurai wallpaper collection"
+  onclick="window.open(this.src, '_blank')"
 >
 
-  <h1>The Beauty of Samurai – 10 Wallpapers</h1>
+<h1 id="product-title">
+The Beauty of Samurai – 10 Wallpapers
+</h1>
 
-  <p class="description">
-    Discover the beauty and spirit of traditional Japanese samurai art.
-    This digital collection includes 10 Japanese-inspired smartphone wallpapers.
-    Bring the elegance of Japan to your everyday life.
+<p class="description" id="product-description">
+Bring the spirit of traditional Japan to your smartphone.
+This exclusive collection features 10 Japanese-inspired samurai wallpapers,
+blending powerful warrior imagery with elegant sumi-e ink art.
+</p>
+
+<section class="details">
+  <h2 id="included-title">What's Included</h2>
+  <ul id="included-list">
+    <li>10 high-quality JPG wallpapers</li>
+    <li>Resolution: 1080 × 1920 pixels</li>
+    <li>Vertical smartphone format</li>
+    <li>Digital download in ZIP format</li>
+  </ul>
+</section>
+
+<section class="details">
+  <h2 id="important-title">Important Information</h2>
+  <p id="important-text">
+    This is a digital product. No physical item will be shipped.
+    Display your love for Japanese culture with timeless samurai-inspired artwork.
   </p>
+</section>
 
-  <p class="price">Coming Soon</p>
+<p class="price" id="price">Coming Soon</p>
 
-  <a class="back" href="index.html">← Back to Collection</a>
+<a class="back" id="back-link" href="index.html">
+← Back to Collection
+</a>
+
 </main>
 
 <footer>
   © 2026 SAMURAI ART STUDIO
 </footer>
+
 <script>
 function changeLanguage(lang) {
   const ja = lang === 'ja';
 
-  document.querySelector('main h1').textContent =
+  document.getElementById('product-title').textContent =
     ja ? '侍の美 ― スマホ壁紙10枚セット' :
     'The Beauty of Samurai – 10 Wallpapers';
 
-  document.querySelector('.description').textContent =
+  document.getElementById('product-description').textContent =
     ja
-      ? '日本の伝統的な侍の美しさと精神を表現したデジタル作品です。スマートフォン用壁紙10枚を収録しています。'
-      : 'Discover the beauty and spirit of traditional Japanese samurai art. This digital collection includes 10 Japanese-inspired smartphone wallpapers. Bring the elegance of Japan to your everyday life.';
+    ? '日本の伝統的な侍の精神と水墨画の美しさを表現した、スマートフォン用壁紙10枚のコレクションです。'
+    : 'Bring the spirit of traditional Japan to your smartphone. This exclusive collection features 10 Japanese-inspired samurai wallpapers, blending powerful warrior imagery with elegant sumi-e ink art.';
 
-  document.querySelector('.price').textContent =
+  document.getElementById('included-title').textContent =
+    ja ? '商品内容' : "What's Included";
+
+  document.getElementById('included-list').innerHTML =
+    ja
+    ? '<li>高画質JPG壁紙10枚</li><li>画像サイズ：1080 × 1920 px</li><li>縦長スマートフォン用</li><li>ZIP形式のデジタルダウンロード</li>'
+    : '<li>10 high-quality JPG wallpapers</li><li>Resolution: 1080 × 1920 pixels</li><li>Vertical smartphone format</li><li>Digital download in ZIP format</li>';
+
+  document.getElementById('important-title').textContent =
+    ja ? 'ご購入前にご確認ください' : 'Important Information';
+
+  document.getElementById('important-text').textContent =
+    ja
+    ? '本商品はデジタル商品です。物理的な商品は発送されません。日本文化と侍をテーマにしたアートをお楽しみください。'
+    : 'This is a digital product. No physical item will be shipped. Display your love for Japanese culture with timeless samurai-inspired artwork.';
+
+  document.getElementById('price').textContent =
     ja ? '近日公開' : 'Coming Soon';
 
-  document.querySelector('.back').textContent =
+  document.getElementById('back-link').textContent =
     ja ? '← 商品一覧に戻る' : '← Back to Collection';
 
   document.documentElement.lang = lang;
 }
 </script>
+
 </body>
 </html>
