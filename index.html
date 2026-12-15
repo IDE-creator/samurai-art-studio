@@ -7,6 +7,24 @@
 <meta name="theme-color" content="#111111">
 <meta name="description" content="Discover Japanese samurai-inspired digital art and wallpapers.">
 <title>SAMURAI ART STUDIO | THE SPIRIT OF JAPAN</title>
+.site-nav {
+  margin-top:20px;
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:25px;
+}
+
+.site-nav a {
+  color:#d5b36a;
+  text-decoration:none;
+  font:11px Arial,sans-serif;
+  letter-spacing:2px;
+}
+
+.site-nav a:hover {
+  color:#fff;
+}
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#111;color:#f5f0e6;font-family:Georgia,serif}
@@ -33,6 +51,11 @@ footer{padding:25px;text-align:center;border-top:1px solid #514329;color:#888;fo
 <header>
 <div class="logo">SAMURAI ART STUDIO</div>
 <div class="tagline">THE SPIRIT OF JAPAN</div>
+<nav class="site-nav">
+  <a href="index.html">HOME</a>
+  <a href="product.html">DIGITAL ART</a>
+  <a href="collection.html">COLLECTION</a>
+</nav>
 <div>
   <button onclick="changeHomeLanguage('en')">English</button>
   <button onclick="changeHomeLanguage('ja')">日本語</button>
