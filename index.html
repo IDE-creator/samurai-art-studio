@@ -134,7 +134,10 @@ footer{padding:25px;text-align:center;border-top:1px solid #514329;color:#888;fo
 </div>
 </div>
 
-<p class="intro">More collections coming soon.</p>
+<p class="intro" id="more-collections">
+  More collections coming soon.
+  
+</p>
 
 <h2 id="samurai-collection-title">SAMURAI COLLECTION</h2>
 
@@ -303,7 +306,7 @@ function changeHomeLanguage(lang) {
   document.querySelectorAll('.product p')[2].textContent =
   ja ? 'デジタル壁紙コレクション' : 'Digital wallpaper collection';
 
-document.querySelector('#collection > .intro:last-child').textContent =
+  document.querySelector('#more-collections').textContent =
   ja ? '新しいコレクションも近日公開予定です。' : 'More collections coming soon.';
 
 
