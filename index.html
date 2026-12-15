@@ -351,6 +351,47 @@ document.querySelector('#contact-note').textContent =
   ja ? 'お問い合わせ先は近日公開予定です。' :
   'Contact information coming soon.';
 
+
+  document.querySelector('#samurai-collection-title').textContent =
+    ja ? '日本文化コレクション' : 'SAMURAI COLLECTION';
+
+  document.querySelector('#samurai-collection-intro').textContent =
+    ja
+      ? '日本の文化、伝統、ライフスタイルを厳選したコレクションでご紹介します。'
+      : 'Explore Japanese culture, traditions and lifestyle through our curated collections.';
+
+  document.querySelector('#category-books').textContent =
+    ja ? '侍・日本文化の書籍' : 'Samurai Books';
+
+  document.querySelector('#category-books-text').textContent =
+    ja ? '日本の歴史、武士道、伝統文化に関する書籍。'
+       : 'Japanese history, Bushido and traditional culture.';
+
+  document.querySelector('#category-interior').textContent =
+    ja ? '日本のインテリア' : 'Japanese Interior';
+
+  document.querySelector('#category-interior-text').textContent =
+    ja ? '暮らしを彩る上品な和のデザイン。'
+       : 'Elegant Japanese design for your living space.';
+
+  document.querySelector('#category-stationery').textContent =
+    ja ? '日本の文房具' : 'Japanese Stationery';
+
+  document.querySelector('#category-stationery-text').textContent =
+    ja ? '日本のものづくりに着想を得た美しい文房具。'
+       : 'Beautiful stationery inspired by Japanese craftsmanship.';
+
+  document.querySelector('#category-fashion').textContent =
+    ja ? '日本のファッション' : 'Japanese Fashion';
+
+  document.querySelector('#category-fashion-text').textContent =
+    ja ? '日本らしい美意識を取り入れたファッション。'
+       : 'Japanese-inspired fashion and timeless style.';
+
+  document.querySelectorAll('.category-card span').forEach(el => {
+    el.textContent = ja ? '近日公開' : 'COMING SOON';
+  });
+
   document.documentElement.lang = lang;
 }
 </script>
