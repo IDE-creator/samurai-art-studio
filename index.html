@@ -218,6 +218,17 @@ footer a {
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+@media(max-width:400px) {
+  .site-nav {
+    gap: 14px;
+  }
+
+  .logo {
+    font-size: 19px;
+    letter-spacing: 2px;
+  }
+}
 </style>
 </head>
 
@@ -242,19 +253,19 @@ footer a {
 <main>
 
 <div class="hero">
-  <h1>Discover the Art<br>of Samurai</h1>
+  <h1 id="hero-title">Discover the Art<br>of Samurai</h1>
 
-  <p>
+  <p id="hero-description">
     Explore Japanese-inspired digital wallpapers and artwork,
     inspired by the spirit, beauty and tradition of Japan.
   </p>
 
-  <a class="button" href="#collection">EXPLORE COLLECTION</a>
+  <a class="button" href="#collection" id="hero-button">EXPLORE COLLECTION</a>
 </div>
 
 <section id="collection">
 
-  <h2>Digital Art Collection</h2>
+  <h2 id="digital-title">Digital Art Collection</h2>
 
   <p class="intro" id="digital-intro">
     A collection of digital artworks inspired by samurai culture,
@@ -269,15 +280,15 @@ footer a {
       </a>
 
       <a href="product.html" style="text-decoration:none;color:inherit;">
-        <h3>The Beauty of Samurai – 10 Wallpapers</h3>
+        <h3 id="samurai-product-title">The Beauty of Samurai – 10 Wallpapers</h3>
       </a>
 
-      <p>
+      <p id="samurai-product-description">
         A collection of 10 Japanese-inspired samurai wallpapers.
         Bring the spirit of Japan to your smartphone.
       </p>
 
-      <p class="price">Coming Soon</p>
+      <p class="price" id="samurai-product-price">Coming Soon</p>
     </div>
 
     <div class="product">
@@ -285,8 +296,8 @@ footer a {
         src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=600"
         alt="Japanese traditional street"
       >
-      <h3>Japan Heritage</h3>
-      <p>Japanese inspired art</p>
+      <h3 id="heritage-title">Japan Heritage</h3>
+      <p id="heritage-description">Japanese inspired art</p>
     </div>
 
     <div class="product">
@@ -294,8 +305,8 @@ footer a {
         src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=600"
         alt="Japanese inspired landscape"
       >
-      <h3>Japanese Landscapes</h3>
-      <p>Digital wallpaper collection</p>
+      <h3 id="landscape-title">Japanese Landscapes</h3>
+      <p id="landscape-description">Digital wallpaper collection</p>
     </div>
 
   </div>
@@ -343,14 +354,14 @@ footer a {
     </div>
 
     <div class="category-card">
-  <a href="fashion.html">
-    <h3 id="category-fashion">Japanese Fashion</h3>
-    <p id="category-fashion-text">
-      Japanese-inspired fashion and timeless style.
-    </p>
-    <span class="category-link">EXPLORE COLLECTION</span>
-  </a>
-</div>
+      <a href="fashion.html">
+        <h3 id="category-fashion">Japanese Fashion</h3>
+        <p id="category-fashion-text">
+          Japanese-inspired fashion and timeless style.
+        </p>
+        <span class="category-link">EXPLORE COLLECTION</span>
+      </a>
+    </div>
 
   </div>
 
@@ -431,148 +442,145 @@ footer a {
 </footer>
 
 <script>
+const homeTranslations = {
+  en: {
+    heroTitle: 'Discover the Art<br>of Samurai',
+    heroDescription: 'Explore Japanese-inspired digital wallpapers and artwork, inspired by the spirit, beauty and tradition of Japan.',
+    heroButton: 'EXPLORE COLLECTION',
+    digitalTitle: 'Digital Art Collection',
+    digitalIntro: 'A collection of digital artworks inspired by samurai culture, traditional Japanese ink painting and timeless landscapes.',
+    samuraiTitle: 'The Beauty of Samurai – 10 Wallpapers',
+    samuraiDescription: 'A collection of 10 Japanese-inspired samurai wallpapers. Bring the spirit of Japan to your smartphone.',
+    price: 'Coming Soon',
+    heritageTitle: 'Japan Heritage',
+    heritageDescription: 'Japanese inspired art',
+    landscapeTitle: 'Japanese Landscapes',
+    landscapeDescription: 'Digital wallpaper collection',
+    moreCollections: 'More collections coming soon.',
+    collectionTitle: 'SAMURAI COLLECTION',
+    collectionIntro: 'Explore Japanese culture, traditions and lifestyle through our curated collections.',
+    books: 'Samurai Books',
+    booksText: 'Japanese history, Bushido and traditional culture.',
+    interior: 'Japanese Interior',
+    interiorText: 'Elegant Japanese design for your living space.',
+    stationery: 'Japanese Stationery',
+    stationeryText: 'Beautiful stationery inspired by Japanese craftsmanship.',
+    fashion: 'Japanese Fashion',
+    fashionText: 'Japanese-inspired fashion and timeless style.',
+    explore: 'EXPLORE COLLECTION',
+    aboutTitle: 'About Us',
+    aboutText: 'SAMURAI ART STUDIO celebrates the spirit of Japan through digital art inspired by samurai culture, traditional Japanese aesthetics and timeless beauty. We bring the essence of Japanese heritage into modern everyday life.',
+    featuresTitle: 'Why Choose Us',
+    feature1Title: 'High Quality',
+    feature1Text: 'Carefully designed digital artwork.',
+    feature2Title: 'Japanese Inspiration',
+    feature2Text: 'Inspired by traditional Japanese culture.',
+    feature3Title: 'Digital Products',
+    feature3Text: 'Digital artwork for your everyday life.',
+    contactTitle: 'Contact Us',
+    contactText: 'Have a question about our digital artwork? We look forward to hearing from you.',
+    contactNote: 'Contact information coming soon.'
+  },
+
+  ja: {
+    heroTitle: '侍の芸術を<br>発見する',
+    heroDescription: '侍の精神、日本の美しさと伝統を感じるデジタルアート。',
+    heroButton: 'コレクションを見る',
+    digitalTitle: 'デジタルアートコレクション',
+    digitalIntro: '侍文化、伝統的な日本の水墨画、時代を超えた風景から着想を得たデジタル作品。',
+    samuraiTitle: '侍の美 ― スマホ壁紙10枚セット',
+    samuraiDescription: '日本の侍をテーマにしたスマートフォン壁紙10枚セット。',
+    price: '近日公開',
+    heritageTitle: '日本の伝統',
+    heritageDescription: '日本の伝統をテーマにしたアート',
+    landscapeTitle: '日本の風景',
+    landscapeDescription: 'デジタル壁紙コレクション',
+    moreCollections: '新しいコレクションも近日公開予定です。',
+    collectionTitle: '日本文化コレクション',
+    collectionIntro: '日本の文化、伝統、ライフスタイルを厳選したコレクションでご紹介します。',
+    books: '侍・日本文化の書籍',
+    booksText: '日本の歴史、武士道、伝統文化に関する書籍。',
+    interior: '日本のインテリア',
+    interiorText: '暮らしを彩る上品な和のデザイン。',
+    stationery: '日本の文房具',
+    stationeryText: '日本のものづくりに着想を得た美しい文房具。',
+    fashion: '日本のファッション',
+    fashionText: '日本らしい美意識を取り入れたファッション。',
+    explore: 'コレクションを見る',
+    aboutTitle: '私たちについて',
+    aboutText: 'SAMURAI ART STUDIOは、侍文化、日本の伝統美、時代を超えた美しさに着想を得たデジタルアートを通じて、日本の精神を世界に届けるブランドです。日本の伝統を現代の日常に取り入れる作品をお届けします。',
+    featuresTitle: '選ばれる理由',
+    feature1Title: '高品質',
+    feature1Text: '丁寧にデザインされたデジタルアート。',
+    feature2Title: '日本からのインスピレーション',
+    feature2Text: '日本の伝統文化から着想を得た作品。',
+    feature3Title: 'デジタル商品',
+    feature3Text: '日常を彩るデジタルアート。',
+    contactTitle: 'お問い合わせ',
+    contactText: 'デジタルアートについてご質問がありますか？お気軽にお問い合わせください。',
+    contactNote: 'お問い合わせ先は近日公開予定です。'
+  }
+};
+
 function changeHomeLanguage(lang) {
-
-  const ja = lang === 'ja';
-
-  document.querySelector('.hero h1').innerHTML =
-    ja ? '侍の芸術を<br>発見する' : 'Discover the Art<br>of Samurai';
-
-  document.querySelector('.hero p').textContent =
-    ja
-      ? '侍の精神、日本の美しさと伝統を感じるデジタルアート。'
-      : 'Explore Japanese-inspired digital wallpapers and artwork, inspired by the spirit, beauty and tradition of Japan.';
-
-  document.querySelector('#collection h2').textContent =
-    ja ? 'デジタルアートコレクション' : 'Digital Art Collection';
-
-  document.querySelector('#digital-intro').textContent =
-    ja
-      ? '侍文化、伝統的な日本の水墨画、時代を超えた風景から着想を得たデジタル作品。'
-      : 'A collection of digital artworks inspired by samurai culture, traditional Japanese ink painting and timeless landscapes.';
-
-  document.querySelector('.hero .button').textContent =
-    ja ? 'コレクションを見る' : 'EXPLORE COLLECTION';
-
-  document.querySelectorAll('.product h3')[0].textContent =
-    ja ? '侍の美 ― スマホ壁紙10枚セット' : 'The Beauty of Samurai – 10 Wallpapers';
-
-  document.querySelectorAll('.product p')[0].textContent =
-    ja
-      ? '日本の侍をテーマにしたスマートフォン壁紙10枚セット。'
-      : 'A collection of 10 Japanese-inspired samurai wallpapers. Bring the spirit of Japan to your smartphone.';
-
-  document.querySelector('.price').textContent =
-    ja ? '近日公開' : 'Coming Soon';
-
-  document.querySelectorAll('.product h3')[1].textContent =
-    ja ? '日本の伝統' : 'Japan Heritage';
-
-  document.querySelectorAll('.product p')[1].textContent =
-    ja ? '日本の伝統をテーマにしたアート' : 'Japanese inspired art';
-
-  document.querySelectorAll('.product h3')[2].textContent =
-    ja ? '日本の風景' : 'Japanese Landscapes';
-
-  document.querySelectorAll('.product p')[2].textContent =
-    ja ? 'デジタル壁紙コレクション' : 'Digital wallpaper collection';
-
-  document.querySelector('#more-collections').textContent =
-    ja ? '新しいコレクションも近日公開予定です。'
-       : 'More collections coming soon.';
-
-  document.querySelector('#samurai-collection-title').textContent =
-    ja ? '日本文化コレクション' : 'SAMURAI COLLECTION';
-
-  document.querySelector('#samurai-collection-intro').textContent =
-    ja
-      ? '日本の文化、伝統、ライフスタイルを厳選したコレクションでご紹介します。'
-      : 'Explore Japanese culture, traditions and lifestyle through our curated collections.';
-
-  document.querySelector('#category-books').textContent =
-    ja ? '侍・日本文化の書籍' : 'Samurai Books';
-
-  document.querySelector('#category-books-text').textContent =
-    ja ? '日本の歴史、武士道、伝統文化に関する書籍。'
-       : 'Japanese history, Bushido and traditional culture.';
-
-  document.querySelector('#category-interior').textContent =
-    ja ? '日本のインテリア' : 'Japanese Interior';
-
-  document.querySelector('#category-interior-text').textContent =
-    ja ? '暮らしを彩る上品な和のデザイン。'
-       : 'Elegant Japanese design for your living space.';
-
-  document.querySelector('#category-stationery').textContent =
-    ja ? '日本の文房具' : 'Japanese Stationery';
-
-  document.querySelector('#category-stationery-text').textContent =
-    ja ? '日本のものづくりに着想を得た美しい文房具。'
-       : 'Beautiful stationery inspired by Japanese craftsmanship.';
-
-  document.querySelector('#category-fashion').textContent =
-    ja ? '日本のファッション' : 'Japanese Fashion';
-
-  document.querySelector('#category-fashion-text').textContent =
-    ja ? '日本らしい美意識を取り入れたファッション。'
-       : 'Japanese-inspired fashion and timeless style.';
-
-  document.querySelectorAll('.category-link').forEach(el => {
-    el.textContent =
-      ja ? 'コレクションを見る' : 'EXPLORE COLLECTION';
-  });
-
-  document.querySelectorAll('.category-coming').forEach(el => {
-    el.textContent =
-      ja ? '近日公開' : 'COMING SOON';
-  });
-
-  document.querySelector('#about-title').textContent =
-    ja ? '私たちについて' : 'About Us';
-
-  document.querySelector('#about-text').textContent =
-    ja
-      ? 'SAMURAI ART STUDIOは、侍文化、日本の伝統美、時代を超えた美しさに着想を得たデジタルアートを通じて、日本の精神を世界に届けるブランドです。日本の伝統を現代の日常に取り入れる作品をお届けします。'
-      : 'SAMURAI ART STUDIO celebrates the spirit of Japan through digital art inspired by samurai culture, traditional Japanese aesthetics and timeless beauty. We bring the essence of Japanese heritage into modern everyday life.';
-
-  document.querySelector('#features-title').textContent =
-    ja ? '選ばれる理由' : 'Why Choose Us';
-
-  document.querySelector('#feature1-title').textContent =
-    ja ? '高品質' : 'High Quality';
-
-  document.querySelector('#feature1-text').textContent =
-    ja ? '丁寧にデザインされたデジタルアート。'
-       : 'Carefully designed digital artwork.';
-
-  document.querySelector('#feature2-title').textContent =
-    ja ? '日本からのインスピレーション'
-       : 'Japanese Inspiration';
-
-  document.querySelector('#feature2-text').textContent =
-    ja ? '日本の伝統文化から着想を得た作品。'
-       : 'Inspired by traditional Japanese culture.';
-
-  document.querySelector('#feature3-title').textContent =
-    ja ? 'デジタル商品' : 'Digital Products';
-
-  document.querySelector('#feature3-text').textContent =
-    ja ? '日常を彩るデジタルアート。'
-       : 'Digital artwork for your everyday life.';
-
-  document.querySelector('#contact-title').textContent =
-    ja ? 'お問い合わせ' : 'Contact Us';
-
-  document.querySelector('#contact-text').textContent =
-    ja
-      ? 'デジタルアートについてご質問がありますか？お気軽にお問い合わせください。'
-      : 'Have a question about our digital artwork? We look forward to hearing from you.';
-
-  document.querySelector('#contact-note').textContent =
-    ja ? 'お問い合わせ先は近日公開予定です。'
-       : 'Contact information coming soon.';
+  const t = homeTranslations[lang] || homeTranslations.en;
 
   document.documentElement.lang = lang;
+
+  document.querySelector('#hero-title').innerHTML = t.heroTitle;
+  document.querySelector('#hero-description').textContent = t.heroDescription;
+  document.querySelector('#hero-button').textContent = t.heroButton;
+
+  document.querySelector('#digital-title').textContent = t.digitalTitle;
+  document.querySelector('#digital-intro').textContent = t.digitalIntro;
+
+  document.querySelector('#samurai-product-title').textContent = t.samuraiTitle;
+  document.querySelector('#samurai-product-description').textContent = t.samuraiDescription;
+  document.querySelector('#samurai-product-price').textContent = t.price;
+
+  document.querySelector('#heritage-title').textContent = t.heritageTitle;
+  document.querySelector('#heritage-description').textContent = t.heritageDescription;
+
+  document.querySelector('#landscape-title').textContent = t.landscapeTitle;
+  document.querySelector('#landscape-description').textContent = t.landscapeDescription;
+
+  document.querySelector('#more-collections').textContent = t.moreCollections;
+  document.querySelector('#samurai-collection-title').textContent = t.collectionTitle;
+  document.querySelector('#samurai-collection-intro').textContent = t.collectionIntro;
+
+  document.querySelector('#category-books').textContent = t.books;
+  document.querySelector('#category-books-text').textContent = t.booksText;
+
+  document.querySelector('#category-interior').textContent = t.interior;
+  document.querySelector('#category-interior-text').textContent = t.interiorText;
+
+  document.querySelector('#category-stationery').textContent = t.stationery;
+  document.querySelector('#category-stationery-text').textContent = t.stationeryText;
+
+  document.querySelector('#category-fashion').textContent = t.fashion;
+  document.querySelector('#category-fashion-text').textContent = t.fashionText;
+
+  document.querySelectorAll('.category-link').forEach(el => {
+    el.textContent = t.explore;
+  });
+
+  document.querySelector('#about-title').textContent = t.aboutTitle;
+  document.querySelector('#about-text').textContent = t.aboutText;
+
+  document.querySelector('#features-title').textContent = t.featuresTitle;
+
+  document.querySelector('#feature1-title').textContent = t.feature1Title;
+  document.querySelector('#feature1-text').textContent = t.feature1Text;
+
+  document.querySelector('#feature2-title').textContent = t.feature2Title;
+  document.querySelector('#feature2-text').textContent = t.feature2Text;
+
+  document.querySelector('#feature3-title').textContent = t.feature3Title;
+  document.querySelector('#feature3-text').textContent = t.feature3Text;
+
+  document.querySelector('#contact-title').textContent = t.contactTitle;
+  document.querySelector('#contact-text').textContent = t.contactText;
+  document.querySelector('#contact-note').textContent = t.contactNote;
 }
 </script>
 
