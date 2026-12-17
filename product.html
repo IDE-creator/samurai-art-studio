@@ -4,7 +4,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="The Beauty of Samurai - 10 Japanese-inspired smartphone wallpapers.">
+<meta name="theme-color" content="#101010">
 <title>The Beauty of Samurai | SAMURAI ART STUDIO</title>
+
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DJ95W7B312"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-DJ95W7B312');
+</script>
+
 <style>
 * { box-sizing: border-box; }
 
@@ -40,6 +52,7 @@ header button {
   color: #d5b66d;
   border: 1px solid #8b713d;
   border-radius: 4px;
+  cursor: pointer;
 }
 
 main {
@@ -176,7 +189,6 @@ Bring the beauty and spirit of Japan to your everyday life.
   </ul>
 </section>
 
-
 <a
   class="buy-now"
   id="buy-now"
@@ -192,8 +204,6 @@ Bring the beauty and spirit of Japan to your everyday life.
 </a>
 
 </main>
-
-
 
 <footer>
   <p>© 2026 SAMURAI ART STUDIO</p>
@@ -239,7 +249,7 @@ function changeLanguage(lang) {
     : '<li>10 high-quality JPG wallpapers</li><li>Resolution: 1080 × 1920 pixels</li><li>Vertical smartphone format</li><li>Digital download in ZIP format</li>';
 
   document.getElementById('buy-now').textContent =
-  ja ? 'BOOTHで購入する' : 'BUY NOW';
+    ja ? 'BOOTHで購入する' : 'BUY NOW';
 
   document.getElementById('back-link').textContent =
     ja ? '← 商品一覧に戻る' : '← Back to Collection';
@@ -247,7 +257,6 @@ function changeLanguage(lang) {
   document.documentElement.lang = lang;
 }
 </script>
-
 
 </body>
 </html>
