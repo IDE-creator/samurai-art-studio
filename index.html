@@ -18,9 +18,7 @@ gtag('config', 'G-DJ95W7B312');
 </script>
 
 <style>
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 body {
   margin: 0;
@@ -63,13 +61,9 @@ header {
   letter-spacing: 2px;
 }
 
-.site-nav a:hover {
-  color: #fff;
-}
+.site-nav a:hover { color: #fff; }
 
-.language-buttons {
-  margin-top: 18px;
-}
+.language-buttons { margin-top: 18px; }
 
 .language-buttons button {
   background: transparent;
@@ -167,11 +161,9 @@ h2 {
   color: #aaa;
 }
 
-.price {
-  color: #d5b36a !important;
-}
+.price { color: #d5b36a !important; }
 
-/* RECOMMENDED JAPAN PRODUCTS */
+/* RECOMMENDED PRODUCTS */
 
 .recommendations {
   background: #151515;
@@ -185,41 +177,84 @@ h2 {
   letter-spacing: 4px;
 }
 
-.recommendation-grid {
+.product-controls {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 30px auto;
+  max-width: 850px;
+}
+
+.product-filter {
+  background: transparent;
+  border: 1px solid #806b43;
+  color: #d5b36a;
+  padding: 10px 13px;
+  cursor: pointer;
+  font: 10px Arial, sans-serif;
+  letter-spacing: 1px;
+}
+
+.product-filter.active {
+  background: #d5b36a;
+  color: #111;
+}
+
+.rakuten-products {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 14px;
   max-width: 1000px;
-  margin: 35px auto;
+  margin: 30px auto;
+  text-align: left;
 }
 
-.recommendation-card {
+.rakuten-card {
   background: #1c1c1c;
   border: 1px solid #514329;
-  padding: 25px 14px;
-  transition: border-color .3s;
+  padding: 10px;
+  min-width: 0;
 }
 
-.recommendation-card:hover {
-  border-color: #d5b36a;
+.rakuten-card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  background: #fff;
+  display: block;
 }
 
-.recommendation-card .number {
-  color: #a89060;
-  font: 11px Arial, sans-serif;
-  letter-spacing: 3px;
-}
-
-.recommendation-card h3 {
+.rakuten-card h3 {
   color: #e2c27b;
-  font-size: 15px;
-  font-weight: normal;
+  font-size: 14px;
   line-height: 1.6;
+  font-weight: normal;
+  overflow-wrap: anywhere;
 }
 
-.recommendation-card p {
+.rakuten-price {
+  color: #d5b36a;
+  font: 14px Arial, sans-serif;
+}
+
+.rakuten-card a {
+  display: block;
+  text-align: center;
+  padding: 12px 6px;
+  margin-top: 12px;
+  background: #d5b36a;
+  color: #111;
+  text-decoration: none;
+  font: 11px Arial, sans-serif;
+}
+
+.product-loading {
+  grid-column: 1 / -1;
   color: #aaa;
-  font: 12px/1.8 Arial, sans-serif;
+  font: 13px/1.8 Arial, sans-serif;
+  padding: 25px;
+  text-align: center;
 }
 
 .recommendation-status {
@@ -257,24 +292,13 @@ footer a {
 }
 
 @media(min-width:650px) {
-  .products {
-    grid-template-columns: repeat(3, 1fr);
-  }
-
-  .recommendation-grid {
-    grid-template-columns: repeat(4, 1fr);
-  }
+  .products { grid-template-columns: repeat(3, 1fr); }
+  .rakuten-products { grid-template-columns: repeat(4, 1fr); }
 }
 
 @media(max-width:400px) {
-  .site-nav {
-    gap: 14px;
-  }
-
-  .logo {
-    font-size: 19px;
-    letter-spacing: 2px;
-  }
+  .site-nav { gap: 14px; }
+  .logo { font-size: 19px; letter-spacing: 2px; }
 }
 </style>
 </head>
@@ -302,13 +326,13 @@ footer a {
 
 <div class="hero">
   <h1 id="hero-title">Discover the Art<br>of Samurai</h1>
-
   <p id="hero-description">
     Explore Japanese-inspired digital wallpapers and artwork,
     inspired by the spirit, beauty and tradition of Japan.
   </p>
-
-  <a class="button" href="#collection" id="hero-button">EXPLORE COLLECTION</a>
+  <a class="button" href="#collection" id="hero-button">
+    EXPLORE COLLECTION
+  </a>
 </div>
 
 <section id="collection">
@@ -328,7 +352,9 @@ footer a {
       </a>
 
       <a href="product.html" style="text-decoration:none;color:inherit;">
-        <h3 id="samurai-product-title">The Beauty of Samurai – 10 Wallpapers</h3>
+        <h3 id="samurai-product-title">
+          The Beauty of Samurai – 10 Wallpapers
+        </h3>
       </a>
 
       <p id="samurai-product-description">
@@ -340,19 +366,15 @@ footer a {
     </div>
 
     <div class="product">
-      <img
-        src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=600"
-        alt="Japanese traditional street"
-      >
+      <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=600"
+        alt="Japanese traditional street">
       <h3 id="heritage-title">Japan Heritage</h3>
       <p id="heritage-description">Japanese inspired art</p>
     </div>
 
     <div class="product">
-      <img
-        src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=600"
-        alt="Japanese inspired landscape"
-      >
+      <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=600"
+        alt="Japanese inspired landscape">
       <h3 id="landscape-title">Japanese Landscapes</h3>
       <p id="landscape-description">Digital wallpaper collection</p>
     </div>
@@ -365,7 +387,7 @@ footer a {
 
 </section>
 
-<!-- RECOMMENDED JAPAN PRODUCTS -->
+<!-- AUTOMATED PRODUCT DISPLAY -->
 
 <section class="recommendations" id="recommended">
 
@@ -373,69 +395,65 @@ footer a {
     CURATED JAPANESE SELECTION
   </div>
 
-  <h2 id="recommendation-title">Recommended Japan Products</h2>
+  <h2 id="recommendation-title">
+    Recommended Japan Products
+  </h2>
 
   <p class="intro" id="recommendation-intro">
     Discover selected products inspired by Japanese culture,
     craftsmanship and everyday beauty.
   </p>
 
-  <div class="recommendation-grid">
+  <div class="product-controls">
 
-    <div class="recommendation-card">
-      <div class="number">01 / CULTURE</div>
-      <h3 id="recommend-culture-title">Japanese Culture & Books</h3>
-      <p id="recommend-culture-text">
-        Books about Japanese history, art and traditions.
-      </p>
-    </div>
+    <button class="product-filter active"
+      data-category="all"
+      onclick="filterProducts('all')">ALL</button>
 
-    <div class="recommendation-card">
-      <div class="number">02 / INTERIOR</div>
-      <h3 id="recommend-interior-title">Japanese Interior</h3>
-      <p id="recommend-interior-text">
-        Minimalist design and Japanese-inspired home accessories.
-      </p>
-    </div>
+    <button class="product-filter"
+      data-category="culture"
+      onclick="filterProducts('culture')">CULTURE</button>
 
-    <div class="recommendation-card">
-      <div class="number">03 / STATIONERY</div>
-      <h3 id="recommend-stationery-title">Japanese Stationery</h3>
-      <p id="recommend-stationery-text">
-        Thoughtful stationery and beautiful writing tools.
-      </p>
-    </div>
+    <button class="product-filter"
+      data-category="interior"
+      onclick="filterProducts('interior')">INTERIOR</button>
 
-    <div class="recommendation-card">
-      <div class="number">04 / LIFESTYLE</div>
-      <h3 id="recommend-lifestyle-title">Japanese Lifestyle</h3>
-      <p id="recommend-lifestyle-text">
-        Everyday items inspired by Japanese aesthetics.
-      </p>
-    </div>
+    <button class="product-filter"
+      data-category="stationery"
+      onclick="filterProducts('stationery')">STATIONERY</button>
+
+    <button class="product-filter"
+      data-category="lifestyle"
+      onclick="filterProducts('lifestyle')">LIFESTYLE</button>
 
   </div>
 
+  <div id="rakuten-products" class="rakuten-products">
+    <p class="product-loading">
+      Product collection is being prepared.
+    </p>
+  </div>
+
   <div class="recommendation-status">
-    <strong id="recommendation-status-title">PRODUCT SELECTION IN PROGRESS</strong>
+    <strong id="recommendation-status-title">
+      PRODUCT COLLECTION
+    </strong>
+
     <p id="recommendation-status-text">
-      Our recommended product collection is being prepared.
-      Please check back soon.
+      Our selected Japanese products will appear here
+      when product data becomes available.
     </p>
   </div>
 
   <p class="recommendation-note" id="recommendation-note">
-    Product listings and affiliate links will be added after the official
-    product data connection is configured. Product information will be
-    checked before publication.
+    Product information and affiliate links will be displayed
+    after verification and configuration.
   </p>
 
 </section>
 
 <section id="about">
-
   <h2 id="about-title">About Us</h2>
-
   <p class="intro" id="about-text">
     SAMURAI ART STUDIO celebrates the spirit of Japan
     through digital art inspired by samurai culture,
@@ -443,11 +461,9 @@ footer a {
     We bring the essence of Japanese heritage
     into modern everyday life.
   </p>
-
 </section>
 
 <section id="features">
-
   <h2 id="features-title">Why Choose Us</h2>
 
   <div class="products">
@@ -468,46 +484,29 @@ footer a {
     </div>
 
   </div>
-
 </section>
 
 <section id="contact">
-
   <h2 id="contact-title">Contact Us</h2>
-
   <p class="intro" id="contact-text">
     Have a question about our digital artwork?
     We look forward to hearing from you.
   </p>
-
-  <p id="contact-note">
-    Contact information coming soon.
-  </p>
-
+  <p id="contact-note">Contact information coming soon.</p>
 </section>
 
 </main>
 
 <footer>
-
   <p>© 2026 SAMURAI ART STUDIO</p>
-
-  <p>
-    <a href="license.html">License / 利用条件</a>
-  </p>
-
-  <p>
-    <a href="privacy.html">Privacy Policy / プライバシーポリシー</a>
-  </p>
-
-  <p>
-    <a href="contact.html">Contact / お問い合わせ</a>
-  </p>
-
+  <p><a href="license.html">License / 利用条件</a></p>
+  <p><a href="privacy.html">Privacy Policy / プライバシーポリシー</a></p>
+  <p><a href="contact.html">Contact / お問い合わせ</a></p>
 </footer>
 
 <script>
 const homeTranslations = {
+
   en: {
     heroTitle: 'Discover the Art<br>of Samurai',
     heroDescription: 'Explore Japanese-inspired digital wallpapers and artwork, inspired by the spirit, beauty and tradition of Japan.',
@@ -516,7 +515,6 @@ const homeTranslations = {
     digitalIntro: 'A collection of digital artworks inspired by samurai culture, traditional Japanese ink painting and timeless landscapes.',
     samuraiTitle: 'The Beauty of Samurai – 10 Wallpapers',
     samuraiDescription: 'A collection of 10 Japanese-inspired samurai wallpapers. Bring the spirit of Japan to your smartphone.',
-    price: '¥500',
     heritageTitle: 'Japan Heritage',
     heritageDescription: 'Japanese inspired art',
     landscapeTitle: 'Japanese Landscapes',
@@ -525,17 +523,9 @@ const homeTranslations = {
     recommendationLabel: 'CURATED JAPANESE SELECTION',
     recommendationTitle: 'Recommended Japan Products',
     recommendationIntro: 'Discover selected products inspired by Japanese culture, craftsmanship and everyday beauty.',
-    cultureTitle: 'Japanese Culture & Books',
-    cultureText: 'Books about Japanese history, art and traditions.',
-    recommendInteriorTitle: 'Japanese Interior',
-    recommendInteriorText: 'Minimalist design and Japanese-inspired home accessories.',
-    stationeryTitle: 'Japanese Stationery',
-    stationeryText: 'Thoughtful stationery and beautiful writing tools.',
-    lifestyleTitle: 'Japanese Lifestyle',
-    lifestyleText: 'Everyday items inspired by Japanese aesthetics.',
-    statusTitle: 'PRODUCT SELECTION IN PROGRESS',
-    statusText: 'Our recommended product collection is being prepared. Please check back soon.',
-    note: 'Product listings and affiliate links will be added after the official product data connection is configured. Product information will be checked before publication.',
+    statusTitle: 'PRODUCT COLLECTION',
+    statusText: 'Our selected Japanese products will appear here when product data becomes available.',
+    note: 'Product information and affiliate links will be displayed after verification and configuration.',
     aboutTitle: 'About Us',
     aboutText: 'SAMURAI ART STUDIO celebrates the spirit of Japan through digital art inspired by samurai culture, traditional Japanese aesthetics and timeless beauty. We bring the essence of Japanese heritage into modern everyday life.',
     featuresTitle: 'Why Choose Us',
@@ -558,7 +548,6 @@ const homeTranslations = {
     digitalIntro: '侍文化、伝統的な日本の水墨画、時代を超えた風景から着想を得たデジタル作品。',
     samuraiTitle: '侍の美 ― スマホ壁紙10枚セット',
     samuraiDescription: '日本の侍をテーマにしたスマートフォン壁紙10枚セット。',
-    price: '¥500',
     heritageTitle: '日本の伝統',
     heritageDescription: '日本の伝統をテーマにしたアート',
     landscapeTitle: '日本の風景',
@@ -567,17 +556,9 @@ const homeTranslations = {
     recommendationLabel: '日本の厳選アイテム',
     recommendationTitle: 'おすすめ日本商品',
     recommendationIntro: '日本の文化、ものづくり、日常の美しさから選んだ商品をご紹介します。',
-    cultureTitle: '日本文化・書籍',
-    cultureText: '日本の歴史、芸術、伝統に関する書籍。',
-    recommendInteriorTitle: '日本のインテリア',
-    recommendInteriorText: 'シンプルなデザインと和の暮らしを彩るアイテム。',
-    stationeryTitle: '日本の文房具',
-    stationeryText: '使いやすさと美しさを備えた筆記具や文房具。',
-    lifestyleTitle: '日本のライフスタイル',
-    lifestyleText: '日本の美意識を取り入れた日用品。',
-    statusTitle: '商品選定・準備中',
-    statusText: 'おすすめ商品のコレクションを準備しています。公開までお待ちください。',
-    note: '公式の商品データ連携を設定した後、商品情報とアフィリエイトリンクを追加します。公開前に商品情報を確認します。',
+    statusTitle: '商品コレクション',
+    statusText: '商品データが準備でき次第、こちらにおすすめ商品を表示します。',
+    note: '商品情報とアフィリエイトリンクは、確認と設定が完了した後に表示します。',
     aboutTitle: '私たちについて',
     aboutText: 'SAMURAI ART STUDIOは、侍文化、日本の伝統美、時代を超えた美しさに着想を得たデジタルアートを通じて、日本の精神を世界に届けるブランドです。日本の伝統を現代の日常に取り入れる作品をお届けします。',
     featuresTitle: '選ばれる理由',
@@ -591,9 +572,11 @@ const homeTranslations = {
     contactText: 'デジタルアートについてご質問がありますか？お気軽にお問い合わせください。',
     contactNote: 'お問い合わせ先は近日公開予定です。'
   }
+
 };
 
 function changeHomeLanguage(lang) {
+
   const t = homeTranslations[lang] || homeTranslations.en;
 
   document.documentElement.lang = lang;
@@ -605,7 +588,6 @@ function changeHomeLanguage(lang) {
     'digital-intro': t.digitalIntro,
     'samurai-product-title': t.samuraiTitle,
     'samurai-product-description': t.samuraiDescription,
-    'samurai-product-price': t.price,
     'heritage-title': t.heritageTitle,
     'heritage-description': t.heritageDescription,
     'landscape-title': t.landscapeTitle,
@@ -614,14 +596,6 @@ function changeHomeLanguage(lang) {
     'recommendation-label': t.recommendationLabel,
     'recommendation-title': t.recommendationTitle,
     'recommendation-intro': t.recommendationIntro,
-    'recommend-culture-title': t.cultureTitle,
-    'recommend-culture-text': t.cultureText,
-    'recommend-interior-title': t.recommendInteriorTitle,
-    'recommend-interior-text': t.recommendInteriorText,
-    'recommend-stationery-title': t.stationeryTitle,
-    'recommend-stationery-text': t.stationeryText,
-    'recommend-lifestyle-title': t.lifestyleTitle,
-    'recommend-lifestyle-text': t.lifestyleText,
     'recommendation-status-title': t.statusTitle,
     'recommendation-status-text': t.statusText,
     'recommendation-note': t.note,
@@ -646,6 +620,146 @@ function changeHomeLanguage(lang) {
 
   document.getElementById('hero-title').innerHTML = t.heroTitle;
 }
+
+/* PRODUCT DATA */
+
+let allProducts = [];
+let currentCategory = 'all';
+
+async function loadProducts() {
+
+  const container = document.getElementById('rakuten-products');
+
+  try {
+
+    const response = await fetch('./products.json');
+
+    if (!response.ok) {
+      throw new Error('Product data unavailable');
+    }
+
+    const data = await response.json();
+
+    if (!Array.isArray(data.products)) {
+      throw new Error('Invalid product data');
+    }
+
+    allProducts = data.products;
+    renderProducts();
+
+  } catch (error) {
+
+    container.innerHTML = `
+      <p class="product-loading">
+        Product collection is being prepared.
+      </p>
+    `;
+
+  }
+}
+
+function renderProducts() {
+
+  const container = document.getElementById('rakuten-products');
+
+  const filtered = allProducts.filter(product => {
+    return currentCategory === 'all' ||
+      product.category === currentCategory;
+  });
+
+  if (filtered.length === 0) {
+
+    container.innerHTML = `
+      <p class="product-loading">
+        No products are currently available in this category.
+      </p>
+    `;
+
+    return;
+  }
+
+  container.innerHTML = '';
+
+  filtered.forEach(product => {
+
+    if (
+      !product ||
+      typeof product.name !== 'string' ||
+      typeof product.image !== 'string' ||
+      !/^https:\/\//i.test(product.image)
+    ) return;
+
+    const card = document.createElement('div');
+    card.className = 'rakuten-card';
+
+    const image = document.createElement('img');
+    image.src = product.image;
+    image.alt = product.name;
+    image.loading = 'lazy';
+    image.onerror = () => {
+      image.style.display = 'none';
+    };
+
+    const title = document.createElement('h3');
+    title.textContent = product.name;
+
+    card.appendChild(image);
+    card.appendChild(title);
+
+    if (
+      product.price !== undefined &&
+      Number.isFinite(Number(product.price)) &&
+      Number(product.price) >= 0
+    ) {
+      const price = document.createElement('p');
+      price.className = 'rakuten-price';
+      price.textContent = '¥' +
+        Number(product.price).toLocaleString('ja-JP');
+      card.appendChild(price);
+    }
+
+    if (
+      typeof product.url === 'string' &&
+      /^https:\/\//i.test(product.url)
+    ) {
+      const link = document.createElement('a');
+      link.href = product.url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer sponsored';
+      link.textContent = 'VIEW PRODUCT';
+      card.appendChild(link);
+    }
+
+    container.appendChild(card);
+
+  });
+
+  if (!container.children.length) {
+    container.innerHTML = `
+      <p class="product-loading">
+        No verified products are currently available.
+      </p>
+    `;
+  }
+}
+
+function filterProducts(category) {
+
+  currentCategory = category;
+
+  document.querySelectorAll('.product-filter').forEach(button => {
+
+    button.classList.toggle(
+      'active',
+      button.dataset.category === category
+    );
+
+  });
+
+  renderProducts();
+}
+
+loadProducts();
 </script>
 
 </body>
