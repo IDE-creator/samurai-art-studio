@@ -5,16 +5,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#111111">
-<meta name="description" content="Discover Japanese samurai-inspired digital art and wallpapers.">
+<meta name="description" content="Discover Japanese samurai-inspired digital art, wallpapers and carefully selected Japanese products.">
 <title>SAMURAI ART STUDIO | THE SPIRIT OF JAPAN</title>
 
 <!-- Google Analytics 4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DJ95W7B312"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-DJ95W7B312');
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-DJ95W7B312');
 </script>
 
 <style>
@@ -209,6 +209,78 @@ h2 {
   letter-spacing: 2px;
 }
 
+/* RECOMMENDED JAPAN PRODUCTS */
+
+.recommendations {
+  background: #151515;
+  border-top: 1px solid #514329;
+  border-bottom: 1px solid #514329;
+}
+
+.recommendation-label {
+  color: #a89060;
+  font: 10px Arial, sans-serif;
+  letter-spacing: 4px;
+}
+
+.recommendation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  max-width: 1000px;
+  margin: 35px auto;
+}
+
+.recommendation-card {
+  background: #1c1c1c;
+  border: 1px solid #514329;
+  padding: 25px 14px;
+  transition: border-color .3s;
+}
+
+.recommendation-card:hover {
+  border-color: #d5b36a;
+}
+
+.recommendation-card .number {
+  color: #a89060;
+  font: 11px Arial, sans-serif;
+  letter-spacing: 3px;
+}
+
+.recommendation-card h3 {
+  color: #e2c27b;
+  font-size: 15px;
+  font-weight: normal;
+  line-height: 1.6;
+}
+
+.recommendation-card p {
+  color: #aaa;
+  font: 12px/1.8 Arial, sans-serif;
+}
+
+.recommendation-status {
+  max-width: 650px;
+  margin: 25px auto 0;
+  padding: 22px;
+  border: 1px solid #514329;
+  color: #bbb;
+  font: 12px/1.8 Arial, sans-serif;
+}
+
+.recommendation-status strong {
+  color: #d5b36a;
+  font-weight: normal;
+}
+
+.recommendation-note {
+  color: #777;
+  font: 10px/1.8 Arial, sans-serif;
+  max-width: 650px;
+  margin: 20px auto 0;
+}
+
 footer {
   padding: 25px;
   text-align: center;
@@ -225,6 +297,10 @@ footer a {
 @media(min-width:650px) {
   .products {
     grid-template-columns: repeat(3, 1fr);
+  }
+
+  .recommendation-grid {
+    grid-template-columns: repeat(4, 1fr);
   }
 }
 
@@ -251,6 +327,7 @@ footer a {
     <a href="index.html">HOME</a>
     <a href="product.html">DIGITAL ART</a>
     <a href="collection.html">COLLECTION</a>
+    <a href="#recommended">JAPAN PRODUCTS</a>
   </nav>
 
   <div class="language-buttons">
@@ -376,6 +453,73 @@ footer a {
 
 </section>
 
+<!-- RECOMMENDED JAPAN PRODUCTS -->
+
+<section class="recommendations" id="recommended">
+
+  <div class="recommendation-label" id="recommendation-label">
+    CURATED JAPANESE SELECTION
+  </div>
+
+  <h2 id="recommendation-title">Recommended Japan Products</h2>
+
+  <p class="intro" id="recommendation-intro">
+    Discover selected products inspired by Japanese culture,
+    craftsmanship and everyday beauty.
+  </p>
+
+  <div class="recommendation-grid">
+
+    <div class="recommendation-card">
+      <div class="number">01 / CULTURE</div>
+      <h3 id="recommend-culture-title">Japanese Culture & Books</h3>
+      <p id="recommend-culture-text">
+        Books about Japanese history, art and traditions.
+      </p>
+    </div>
+
+    <div class="recommendation-card">
+      <div class="number">02 / INTERIOR</div>
+      <h3 id="recommend-interior-title">Japanese Interior</h3>
+      <p id="recommend-interior-text">
+        Minimalist design and Japanese-inspired home accessories.
+      </p>
+    </div>
+
+    <div class="recommendation-card">
+      <div class="number">03 / STATIONERY</div>
+      <h3 id="recommend-stationery-title">Japanese Stationery</h3>
+      <p id="recommend-stationery-text">
+        Thoughtful stationery and beautiful writing tools.
+      </p>
+    </div>
+
+    <div class="recommendation-card">
+      <div class="number">04 / LIFESTYLE</div>
+      <h3 id="recommend-lifestyle-title">Japanese Lifestyle</h3>
+      <p id="recommend-lifestyle-text">
+        Everyday items inspired by Japanese aesthetics.
+      </p>
+    </div>
+
+  </div>
+
+  <div class="recommendation-status">
+    <strong id="recommendation-status-title">PRODUCT SELECTION IN PROGRESS</strong>
+    <p id="recommendation-status-text">
+      Our recommended product collection is being prepared.
+      Please check back soon.
+    </p>
+  </div>
+
+  <p class="recommendation-note" id="recommendation-note">
+    Product listings and affiliate links will be added after the official
+    product data connection is configured. Product information will be
+    checked before publication.
+  </p>
+
+</section>
+
 <section id="about">
 
   <h2 id="about-title">About Us</h2>
@@ -477,6 +621,20 @@ const homeTranslations = {
     fashion: 'Japanese Fashion',
     fashionText: 'Japanese-inspired fashion and timeless style.',
     explore: 'EXPLORE COLLECTION',
+    recommendationLabel: 'CURATED JAPANESE SELECTION',
+    recommendationTitle: 'Recommended Japan Products',
+    recommendationIntro: 'Discover selected products inspired by Japanese culture, craftsmanship and everyday beauty.',
+    cultureTitle: 'Japanese Culture & Books',
+    cultureText: 'Books about Japanese history, art and traditions.',
+    recommendInteriorTitle: 'Japanese Interior',
+    recommendInteriorText: 'Minimalist design and Japanese-inspired home accessories.',
+    stationeryTitle: 'Japanese Stationery',
+    stationeryText: 'Thoughtful stationery and beautiful writing tools.',
+    lifestyleTitle: 'Japanese Lifestyle',
+    lifestyleText: 'Everyday items inspired by Japanese aesthetics.',
+    statusTitle: 'PRODUCT SELECTION IN PROGRESS',
+    statusText: 'Our recommended product collection is being prepared. Please check back soon.',
+    note: 'Product listings and affiliate links will be added after the official product data connection is configured. Product information will be checked before publication.',
     aboutTitle: 'About Us',
     aboutText: 'SAMURAI ART STUDIO celebrates the spirit of Japan through digital art inspired by samurai culture, traditional Japanese aesthetics and timeless beauty. We bring the essence of Japanese heritage into modern everyday life.',
     featuresTitle: 'Why Choose Us',
@@ -516,6 +674,20 @@ const homeTranslations = {
     fashion: '日本のファッション',
     fashionText: '日本らしい美意識を取り入れたファッション。',
     explore: 'コレクションを見る',
+    recommendationLabel: '日本の厳選アイテム',
+    recommendationTitle: 'おすすめ日本商品',
+    recommendationIntro: '日本の文化、ものづくり、日常の美しさから選んだ商品をご紹介します。',
+    cultureTitle: '日本文化・書籍',
+    cultureText: '日本の歴史、芸術、伝統に関する書籍。',
+    recommendInteriorTitle: '日本のインテリア',
+    recommendInteriorText: 'シンプルなデザインと和の暮らしを彩るアイテム。',
+    stationeryTitle: '日本の文房具',
+    stationeryText: '使いやすさと美しさを備えた筆記具や文房具。',
+    lifestyleTitle: '日本のライフスタイル',
+    lifestyleText: '日本の美意識を取り入れた日用品。',
+    statusTitle: '商品選定・準備中',
+    statusText: 'おすすめ商品のコレクションを準備しています。公開までお待ちください。',
+    note: '公式の商品データ連携を設定した後、商品情報とアフィリエイトリンクを追加します。公開前に商品情報を確認します。',
     aboutTitle: '私たちについて',
     aboutText: 'SAMURAI ART STUDIOは、侍文化、日本の伝統美、時代を超えた美しさに着想を得たデジタルアートを通じて、日本の精神を世界に届けるブランドです。日本の伝統を現代の日常に取り入れる作品をお届けします。',
     featuresTitle: '選ばれる理由',
@@ -536,60 +708,67 @@ function changeHomeLanguage(lang) {
 
   document.documentElement.lang = lang;
 
-  document.querySelector('#hero-title').innerHTML = t.heroTitle;
-  document.querySelector('#hero-description').textContent = t.heroDescription;
-  document.querySelector('#hero-button').textContent = t.heroButton;
+  const textMap = {
+    'hero-description': t.heroDescription,
+    'hero-button': t.heroButton,
+    'digital-title': t.digitalTitle,
+    'digital-intro': t.digitalIntro,
+    'samurai-product-title': t.samuraiTitle,
+    'samurai-product-description': t.samuraiDescription,
+    'samurai-product-price': t.price,
+    'heritage-title': t.heritageTitle,
+    'heritage-description': t.heritageDescription,
+    'landscape-title': t.landscapeTitle,
+    'landscape-description': t.landscapeDescription,
+    'more-collections': t.moreCollections,
+    'samurai-collection-title': t.collectionTitle,
+    'samurai-collection-intro': t.collectionIntro,
+    'category-books': t.books,
+    'category-books-text': t.booksText,
+    'category-interior': t.interior,
+    'category-interior-text': t.interiorText,
+    'category-stationery': t.stationery,
+    'category-stationery-text': t.stationeryText,
+    'category-fashion': t.fashion,
+    'category-fashion-text': t.fashionText,
+    'recommendation-label': t.recommendationLabel,
+    'recommendation-title': t.recommendationTitle,
+    'recommendation-intro': t.recommendationIntro,
+    'recommend-culture-title': t.cultureTitle,
+    'recommend-culture-text': t.cultureText,
+    'recommend-interior-title': t.recommendInteriorTitle,
+    'recommend-interior-text': t.recommendInteriorText,
+    'recommend-stationery-title': t.stationeryTitle,
+    'recommend-stationery-text': t.stationeryText,
+    'recommend-lifestyle-title': t.lifestyleTitle,
+    'recommend-lifestyle-text': t.lifestyleText,
+    'recommendation-status-title': t.statusTitle,
+    'recommendation-status-text': t.statusText,
+    'recommendation-note': t.note,
+    'about-title': t.aboutTitle,
+    'about-text': t.aboutText,
+    'features-title': t.featuresTitle,
+    'feature1-title': t.feature1Title,
+    'feature1-text': t.feature1Text,
+    'feature2-title': t.feature2Title,
+    'feature2-text': t.feature2Text,
+    'feature3-title': t.feature3Title,
+    'feature3-text': t.feature3Text,
+    'contact-title': t.contactTitle,
+    'contact-text': t.contactText,
+    'contact-note': t.contactNote
+  };
 
-  document.querySelector('#digital-title').textContent = t.digitalTitle;
-  document.querySelector('#digital-intro').textContent = t.digitalIntro;
+  Object.entries(textMap).forEach(([id, value]) => {
+    const element = document.getElementById(id);
+    if (element) element.textContent = value;
+  });
 
-  document.querySelector('#samurai-product-title').textContent = t.samuraiTitle;
-  document.querySelector('#samurai-product-description').textContent = t.samuraiDescription;
-  document.querySelector('#samurai-product-price').textContent = t.price;
-
-  document.querySelector('#heritage-title').textContent = t.heritageTitle;
-  document.querySelector('#heritage-description').textContent = t.heritageDescription;
-
-  document.querySelector('#landscape-title').textContent = t.landscapeTitle;
-  document.querySelector('#landscape-description').textContent = t.landscapeDescription;
-
-  document.querySelector('#more-collections').textContent = t.moreCollections;
-  document.querySelector('#samurai-collection-title').textContent = t.collectionTitle;
-  document.querySelector('#samurai-collection-intro').textContent = t.collectionIntro;
-
-  document.querySelector('#category-books').textContent = t.books;
-  document.querySelector('#category-books-text').textContent = t.booksText;
-
-  document.querySelector('#category-interior').textContent = t.interior;
-  document.querySelector('#category-interior-text').textContent = t.interiorText;
-
-  document.querySelector('#category-stationery').textContent = t.stationery;
-  document.querySelector('#category-stationery-text').textContent = t.stationeryText;
-
-  document.querySelector('#category-fashion').textContent = t.fashion;
-  document.querySelector('#category-fashion-text').textContent = t.fashionText;
+  document.getElementById('hero-title').innerHTML = t.heroTitle;
 
   document.querySelectorAll('.category-link').forEach(el => {
     el.textContent = t.explore;
   });
-
-  document.querySelector('#about-title').textContent = t.aboutTitle;
-  document.querySelector('#about-text').textContent = t.aboutText;
-
-  document.querySelector('#features-title').textContent = t.featuresTitle;
-
-  document.querySelector('#feature1-title').textContent = t.feature1Title;
-  document.querySelector('#feature1-text').textContent = t.feature1Text;
-
-  document.querySelector('#feature2-title').textContent = t.feature2Title;
-  document.querySelector('#feature2-text').textContent = t.feature2Text;
-
-  document.querySelector('#feature3-title').textContent = t.feature3Title;
-  document.querySelector('#feature3-text').textContent = t.feature3Text;
-
-  document.querySelector('#contact-title').textContent = t.contactTitle;
-  document.querySelector('#contact-text').textContent = t.contactText;
-  document.querySelector('#contact-note').textContent = t.contactNote;
 }
 </script>
 
