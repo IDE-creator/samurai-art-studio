@@ -171,44 +171,6 @@ h2 {
   color: #d5b36a !important;
 }
 
-.category-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 14px;
-  max-width: 850px;
-  margin: 30px auto;
-}
-
-.category-card {
-  background: #1c1c1c;
-  border: 1px solid #514329;
-  padding: 25px 12px;
-  min-height: 150px;
-}
-
-.category-card a {
-  display: block;
-  text-decoration: none;
-  color: inherit;
-}
-
-.category-card h3 {
-  color: #e2c27b;
-  font-size: 17px;
-  font-weight: normal;
-}
-
-.category-card p {
-  color: #aaa;
-  font: 12px/1.7 Arial, sans-serif;
-}
-
-.category-card span {
-  color: #d5b36a;
-  font: 10px Arial, sans-serif;
-  letter-spacing: 2px;
-}
-
 /* RECOMMENDED JAPAN PRODUCTS */
 
 .recommendations {
@@ -401,56 +363,6 @@ footer a {
     More collections coming soon.
   </p>
 
-  <h2 id="samurai-collection-title">SAMURAI COLLECTION</h2>
-
-  <p class="intro" id="samurai-collection-intro">
-    Explore Japanese culture, traditions and lifestyle through our curated collections.
-  </p>
-
-  <div class="category-grid">
-
-    <div class="category-card">
-      <a href="books.html">
-        <h3 id="category-books">Samurai Books</h3>
-        <p id="category-books-text">
-          Japanese history, Bushido and traditional culture.
-        </p>
-        <span class="category-link">EXPLORE COLLECTION</span>
-      </a>
-    </div>
-
-    <div class="category-card">
-      <a href="interior.html">
-        <h3 id="category-interior">Japanese Interior</h3>
-        <p id="category-interior-text">
-          Elegant Japanese design for your living space.
-        </p>
-        <span class="category-link">EXPLORE COLLECTION</span>
-      </a>
-    </div>
-
-    <div class="category-card">
-      <a href="stationery.html">
-        <h3 id="category-stationery">Japanese Stationery</h3>
-        <p id="category-stationery-text">
-          Beautiful stationery inspired by Japanese craftsmanship.
-        </p>
-        <span class="category-link">EXPLORE COLLECTION</span>
-      </a>
-    </div>
-
-    <div class="category-card">
-      <a href="fashion.html">
-        <h3 id="category-fashion">Japanese Fashion</h3>
-        <p id="category-fashion-text">
-          Japanese-inspired fashion and timeless style.
-        </p>
-        <span class="category-link">EXPLORE COLLECTION</span>
-      </a>
-    </div>
-
-  </div>
-
 </section>
 
 <!-- RECOMMENDED JAPAN PRODUCTS -->
@@ -610,17 +522,6 @@ const homeTranslations = {
     landscapeTitle: 'Japanese Landscapes',
     landscapeDescription: 'Digital wallpaper collection',
     moreCollections: 'More collections coming soon.',
-    collectionTitle: 'SAMURAI COLLECTION',
-    collectionIntro: 'Explore Japanese culture, traditions and lifestyle through our curated collections.',
-    books: 'Samurai Books',
-    booksText: 'Japanese history, Bushido and traditional culture.',
-    interior: 'Japanese Interior',
-    interiorText: 'Elegant Japanese design for your living space.',
-    stationery: 'Japanese Stationery',
-    stationeryText: 'Beautiful stationery inspired by Japanese craftsmanship.',
-    fashion: 'Japanese Fashion',
-    fashionText: 'Japanese-inspired fashion and timeless style.',
-    explore: 'EXPLORE COLLECTION',
     recommendationLabel: 'CURATED JAPANESE SELECTION',
     recommendationTitle: 'Recommended Japan Products',
     recommendationIntro: 'Discover selected products inspired by Japanese culture, craftsmanship and everyday beauty.',
@@ -663,17 +564,6 @@ const homeTranslations = {
     landscapeTitle: '日本の風景',
     landscapeDescription: 'デジタル壁紙コレクション',
     moreCollections: '新しいコレクションも近日公開予定です。',
-    collectionTitle: '日本文化コレクション',
-    collectionIntro: '日本の文化、伝統、ライフスタイルを厳選したコレクションでご紹介します。',
-    books: '侍・日本文化の書籍',
-    booksText: '日本の歴史、武士道、伝統文化に関する書籍。',
-    interior: '日本のインテリア',
-    interiorText: '暮らしを彩る上品な和のデザイン。',
-    stationery: '日本の文房具',
-    stationeryText: '日本のものづくりに着想を得た美しい文房具。',
-    fashion: '日本のファッション',
-    fashionText: '日本らしい美意識を取り入れたファッション。',
-    explore: 'コレクションを見る',
     recommendationLabel: '日本の厳選アイテム',
     recommendationTitle: 'おすすめ日本商品',
     recommendationIntro: '日本の文化、ものづくり、日常の美しさから選んだ商品をご紹介します。',
@@ -721,16 +611,6 @@ function changeHomeLanguage(lang) {
     'landscape-title': t.landscapeTitle,
     'landscape-description': t.landscapeDescription,
     'more-collections': t.moreCollections,
-    'samurai-collection-title': t.collectionTitle,
-    'samurai-collection-intro': t.collectionIntro,
-    'category-books': t.books,
-    'category-books-text': t.booksText,
-    'category-interior': t.interior,
-    'category-interior-text': t.interiorText,
-    'category-stationery': t.stationery,
-    'category-stationery-text': t.stationeryText,
-    'category-fashion': t.fashion,
-    'category-fashion-text': t.fashionText,
     'recommendation-label': t.recommendationLabel,
     'recommendation-title': t.recommendationTitle,
     'recommendation-intro': t.recommendationIntro,
@@ -765,10 +645,6 @@ function changeHomeLanguage(lang) {
   });
 
   document.getElementById('hero-title').innerHTML = t.heroTitle;
-
-  document.querySelectorAll('.category-link').forEach(el => {
-    el.textContent = t.explore;
-  });
 }
 </script>
 
